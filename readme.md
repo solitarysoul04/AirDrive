@@ -45,6 +45,10 @@ Aim is simple: **use a camera to interpret hand gesture of user and analyze it t
 | Soldron 50W 230V Soldering Iron | 1 | $7.42 | Tools | https://robu.in/product/soldron-high-quality-230v-50w-soldering-iron/?gad_source=4&gad_campaignid=20387462343&gbraid=0AAAAADvLFWfycZVXad5uEIKALT2dFp2Gt&gclid=EAIaIQobChMIpqSo4570mAMVY6xmAh3B6C-CEAQYASABEgIfIvD_BwE |
 | HTC DM-830L Digital Pocket Multimeter | 1 | $7.53 | Tools | https://robu.in/product/htc-instrument-mas-830l-digital-pocket-multimeter/ |
 | Hot Melt Glue Gun | 1 | $3.04 | Tools | https://robu.in/product/standard-temperature-corded-glue-gun/ |
+| Miscellaneous | - | $7 | Screws, Nuts, Bolts, etc. | - |
+
+
+Total (approximately): $191
 
 
 ## 3D Model
@@ -52,3 +56,7 @@ https://cad.onshape.com/documents/308b4ad05a2a34d94b80f084/w/18ca252651c78059384
 
 ## Wiring Diagram
 ![Schematic](SCH_Schematic1_1-P1_2026-12-08.png)
+
+### NOTE
+I already had my rover base/chassis made for my earlier projects so haven't rebuilt it. It took me approximately 2 hours to build it. If it additionally counts, here is the lapse link to it: 
+https://lapse.hackclub.com/timelapse/9JgSH-cXbRNi
