@@ -60,3 +60,9 @@ https://cad.onshape.com/documents/308b4ad05a2a34d94b80f084/w/18ca252651c78059384
 ### NOTE
 I already had my rover base/chassis made for my earlier projects so haven't rebuilt it. It took me approximately 2 hours to build it. If it additionally counts, here is the lapse link to it: 
 https://lapse.hackclub.com/timelapse/9JgSH-cXbRNi
+
+Additionally I also had my Raspberry Pi flashed and had installed all the related dependencies and python libraries earlier only which costed me approx 1.3 hours. Related lapse link to it is here: https://lapse.hackclub.com/timelapse/aGtrj36hDN06
+
+Total additional time: 3.3 hours (approximately)
+
+If these counts, I request you to consider these since it took significant time in the process!!
