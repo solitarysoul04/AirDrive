@@ -1,6 +1,9 @@
 # AirDive
 ![AirDrive Rover](image.png)
 
+## The Real Build
+![Build1](<WhatsApp Image 2026-12-28 at 8.38.49 PM.jpeg>) ![Build2](<WhatsApp Image 2026-12-28 at 8.38.48 PM (1).jpeg>) ![Build3](<WhatsApp Image 2026-12-28 at 8.38.48 PM.jpeg>)
+
 **A Raspberry Pi 4B-powered, camera-assisted, gesture-controlled four-wheel rover.**
 
 AirDrive is my upgradation of the AURA Gesture Robo idea. I wanted to move beyond a conventional  joystick-controlled rover and explore a more natural way of giving movement commands using hand gestures. For this version, the design is centered around Raspi 4B and Pi Camera Model Rev1.3 connected through the CSI ribbon interface. The Pi is intended to handle the camera input, gesture-processing logic and motor-controlled signals from onboard brain.
