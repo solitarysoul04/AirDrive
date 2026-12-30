@@ -69,3 +69,6 @@ Additionally I also had my Raspberry Pi flashed and had installed all the relate
 Total additional time: 3.3 hours (approximately)
 
 If these counts, I request you to consider these since it took significant time in the process!!
+
+### AI Usuage Declaration
+AI wasn't used during the whole build of the project.
