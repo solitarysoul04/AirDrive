@@ -57,6 +57,9 @@ Total (approximately): $191
 ## 3D Model
 https://cad.onshape.com/documents/308b4ad05a2a34d94b80f084/w/18ca252651c780593847a847/e/4787cf262be8ac8579df146d?renderMode=0&uiState=6b3110cf81b43645519b85f3
 
+## Demo Video Link
+https://youtu.be/lFJG5im25yc
+
 ## Wiring Diagram
 ![Schematic](SCH_Schematic1_1-P1_2026-12-08.png)
 
@@ -71,4 +74,4 @@ Total additional time: 3.3 hours (approximately)
 If these counts, I request you to consider these since it took significant time in the process!!
 
 ### AI Usuage Declaration
-AI wasn't used during the whole build of the project.
+No AI was used in building this whole project, aside from a single AI-generated image used for the YouTube video thumbnail.
